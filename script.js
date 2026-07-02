@@ -3,5 +3,5 @@ const btnUbah = document.getElementById("btnUbah");
 
 btnUbah.addEventListener("click", function () {
     deskripsi.textContent =
-        "Deskripsi berhasil diubah menggunakan JavaScript.";
+        "Ini adalah fitur deskripsi baru pada branch fitur-deskripsi.";
 });
